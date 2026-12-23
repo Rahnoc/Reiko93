@@ -74,7 +74,7 @@ class Watcher implements Observer {
 }
 
 /**
-	這裡沒使用繼承 Obervables，因為寫範例的說可能已經繼承其他東西，所以沒位置。
+	這裡沒使用繼承 Observables，因為寫範例的說可能已經繼承其他東西，所以沒位置。
 	> haxe 沒有多重繼承
 	> 不然用interface + composite 也能解。
 	才會想到用 using 去硬塞 (透過using使得只有本檔案內生效) (透過針對 {} 什麼物件都能接)。
